@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>George Zhang</title><link href="https://www.georgexyz.com/" rel="alternate"></link><link href="https://www.georgexyz.com/feeds/all.atom.xml" rel="self"></link><id>https://www.georgexyz.com/</id><updated>2026-12-25T00:51:00-05:00</updated><entry><title>2026 Status Update</title><link href="https://www.georgexyz.com/2026-status-update.html" rel="alternate"></link><published>2026-12-25T00:51:00-05:00</published><updated>2026-12-25T00:51:00-05:00</updated><author><name>George Zhang</name></author><id>tag:www.georgexyz.com,2026-12-25:/2026-status-update.html</id><summary type="html">&lt;p&gt;I haven&amp;#8217;t updated this site for some time.  Between personal life and work, things have been busy. 
+<feed xmlns="http://www.w3.org/2005/Atom"><title>George Zhang</title><link href="https://www.georgexyz.com/" rel="alternate"></link><link href="https://www.georgexyz.com/feeds/all.atom.xml" rel="self"></link><id>https://www.georgexyz.com/</id><updated>2026-12-25T10:10:00-05:00</updated><entry><title>OpenCalendar: From Python Inkscape Plugin to JavaScript Web App</title><link href="https://www.georgexyz.com/opencalendar-js-web-app.html" rel="alternate"></link><published>2026-12-25T10:10:00-05:00</published><updated>2026-12-25T10:10:00-05:00</updated><author><name>George Zhang</name></author><id>tag:www.georgexyz.com,2026-12-25:/opencalendar-js-web-app.html</id><summary type="html">&lt;p&gt;Several years ago, I wrote a &lt;a href="https://www.georgexyz.com/python-calendar-app.html"&gt;Python Inkscape extension&lt;/a&gt;
+(&lt;code&gt;create_calendar.py&lt;/code&gt;) to generate a full-size 36&amp;#8221; x 24&amp;#8221; one-page yearly calendar. It worked well,
+but it required installing Inkscape and …&lt;/p&gt;</summary><content type="html">&lt;p&gt;Several years ago, I wrote a &lt;a href="https://www.georgexyz.com/python-calendar-app.html"&gt;Python Inkscape extension&lt;/a&gt;
+(&lt;code&gt;create_calendar.py&lt;/code&gt;) to generate a full-size 36&amp;#8221; x 24&amp;#8221; one-page yearly calendar. It worked well,
+but it required installing Inkscape and running the Python plugin locally before exporting the drawing
+to &lt;span class="caps"&gt;PDF&lt;/span&gt;.&lt;/p&gt;
+&lt;p&gt;To make it usable anywhere in a browser, I used &lt;span class="caps"&gt;AI&lt;/span&gt; to convert the Python drawing code into a
+client-side JavaScript web app. Rather than pulling in heavy external dependencies, the conversion
+split the work into a few focused modules:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;calendar.js&lt;/code&gt;&lt;/strong&gt;: Ports the 4x3 monthly layout, Sunday-first week grids, line stroke width
+  (&lt;code&gt;0.75 pt&lt;/code&gt;), and millimeter/inch coordinates from &lt;code&gt;create_calendar.py&lt;/code&gt; to produce both an &lt;span class="caps"&gt;SVG&lt;/span&gt;
+  sheet preview and &lt;span class="caps"&gt;PDF&lt;/span&gt; drawing commands.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;pdf-writer.js&lt;/code&gt;&lt;/strong&gt;: A lightweight, self-contained &lt;span class="caps"&gt;PDF&lt;/span&gt; 1.4 writer (&lt;code&gt;PdfDocument&lt;/code&gt;) that outputs a
+  2592 x 1728 pt (36&amp;#8221; x 24&amp;#8221;) vector &lt;span class="caps"&gt;PDF&lt;/span&gt; directly in the browser using standard &lt;code&gt;Helvetica&lt;/code&gt; font
+  metrics.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;span class="caps"&gt;UI&lt;/span&gt; (&lt;code&gt;app.js&lt;/code&gt;, &lt;span class="caps"&gt;HTML&lt;/span&gt;, and &lt;span class="caps"&gt;CSS&lt;/span&gt;)&lt;/strong&gt;: Adds a year input (&lt;code&gt;1&lt;/code&gt;–&lt;code&gt;9999&lt;/code&gt;), &lt;strong&gt;Preview&lt;/strong&gt; tabs (&lt;span class="caps"&gt;SVG&lt;/span&gt; Sheet
+  Preview and inline &lt;span class="caps"&gt;PDF&lt;/span&gt; Viewer), and a &lt;strong&gt;Download &lt;span class="caps"&gt;PDF&lt;/span&gt;&lt;/strong&gt; button (&lt;code&gt;OpenCalendar-&amp;lt;year&amp;gt;.pdf&lt;/code&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You can try the app directly on this site on the &lt;a href="/pages/open-calendar.html"&gt;OpenCalendar Web App&lt;/a&gt;
+page, and view both the original Python plugin and the JavaScript source code on GitHub at
+&lt;a href="https://github.com/georgexyz19/OpenCalendar"&gt;https://github.com/georgexyz19/OpenCalendar&lt;/a&gt;.&lt;/p&gt;</content><category term="posts"></category><category term="javascript"></category><category term="python"></category><category term="ai"></category></entry><entry><title>2026 Status Update</title><link href="https://www.georgexyz.com/2026-status-update.html" rel="alternate"></link><published>2026-12-25T00:51:00-05:00</published><updated>2026-12-25T00:51:00-05:00</updated><author><name>George Zhang</name></author><id>tag:www.georgexyz.com,2026-12-25:/2026-status-update.html</id><summary type="html">&lt;p&gt;I haven&amp;#8217;t updated this site for some time.  Between personal life and work, things have been busy. 
 But I am still here and plan to write more in the …&lt;/p&gt;</summary><content type="html">&lt;p&gt;I haven&amp;#8217;t updated this site for some time.  Between personal life and work, things have been busy. 
 But I am still here and plan to write more in the coming months. &lt;/p&gt;
 &lt;p&gt;&lt;span class="caps"&gt;AI&lt;/span&gt; is certainly changing the way we work and helping people get more done. Moving forward, 
