@@ -1,0 +1,32 @@
+================================================================================
+Update Log - georgexyz.com
+================================================================================
+
+Date: 2026-12-25
+--------------------------------------------------------------------------------
+
+[1]
+Prompt:
+Can you check the code in ../OpenCalendar and compose a seperate Page for the OpenCalendar JS web app page in this website. Then add a link to the page under Projects -> "Open Calendar..."
+
+Response:
+- Added `pdf-writer.js`, `calendar.js`, `app.js`, and scoped `open-calendar.css` (under `.oc-app` to avoid Bootstrap 4 conflicts) into `bs4/static/open-calendar/`.
+- Created `content/pages/open-calendar.html` (`/pages/open-calendar.html`) with the Year input, Preview/Download PDF buttons, and Sheet Preview / PDF Viewer tabs.
+- Updated `content/pages/projects.html` under "Open Calendar Inkscape Extension Python App" with a link to `/pages/open-calendar.html`.
+- Built and verified the site with `./venv/bin/pelican -s pelicanconf.py`.
+
+[2]
+Prompt:
+Can you compose a blog post on how we created the js OpenCalendar web app from the original python plugin code? And add a link to the github repo address: https://github.com/georgexyz19/OpenCalendar. Keep the article short and brief.
+
+Response:
+- Created `content/posts/opencalendar-js-web-app.md` (`no: 97`, `slug: opencalendar-js-web-app`, `tags: javascript, python, ai`).
+- Summarized the conversion from `create_calendar.py` to `calendar.js`, `pdf-writer.js`, and `app.js`, with links to `python-calendar-app.md`, `/pages/open-calendar.html`, and `https://github.com/georgexyz19/OpenCalendar`.
+- Rebuilt and verified `output/opencalendar-js-web-app.html` with `./venv/bin/pelican -s pelicanconf.py`.
+
+[3]
+Prompt:
+Can you add a "update_log.txt" file to the project root folder? and add the prompts and response for today's work there also add a date on the top. I plan to keep updating the log file in the future.
+
+Response:
+Created `update_log.txt` in the project root with today's date (`2026-12-25`) at the top and a chronological log of today's prompts and responses.

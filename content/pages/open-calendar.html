@@ -1,0 +1,110 @@
+<html>
+
+<head>
+  <title>OpenCalendar — Yearly Poster PDF Generator</title>
+  <meta name="slug" content="open-calendar" />
+  <meta name="tags" content="Projects, JavaScript, Calendar" />
+  <meta name="date" content="2026-12-25 10:04" />
+  <meta name="modified" content="2026-12-25 10:04" />
+  <meta name="summary" content="Full-size 36 x 24 inch one-page yearly calendar SVG preview and vector PDF generator." />
+</head>
+
+<body>
+  <link rel="stylesheet" href="/theme/open-calendar/open-calendar.css" />
+
+  <div class="oc-app">
+    <div class="app-shell">
+      <header class="top-bar">
+        <div class="brand">
+          <h1>OpenCalendar</h1>
+          <p class="subtitle">Full-size 36&Prime; &times; 24&Prime; one-page yearly calendar PDF generator</p>
+        </div>
+
+        <form id="calendarForm" class="controls" novalidate>
+          <div class="field-group">
+            <label for="yearInput">Year</label>
+            <input
+              id="yearInput"
+              name="year"
+              type="text"
+              inputmode="numeric"
+              autocomplete="off"
+              placeholder="e.g. 2026"
+              value="2026"
+              aria-describedby="yearError"
+            />
+          </div>
+
+          <div class="button-group">
+            <button id="previewBtn" type="submit" class="btn btn-secondary">
+              Preview
+            </button>
+            <button id="downloadBtn" type="button" class="btn btn-primary">
+              Download PDF
+            </button>
+          </div>
+        </form>
+      </header>
+
+      <p id="yearError" class="error-banner" role="alert" hidden></p>
+
+      <main class="workspace">
+        <section class="preview-card" aria-label="Calendar PDF preview">
+          <div class="preview-toolbar">
+            <div class="preview-meta">
+              <span id="fileMeta" class="meta-pill">OpenCalendar-2026.pdf</span>
+              <span class="meta-detail">36&Prime; &times; 24&Prime; (914.4 &times; 609.6 mm)</span>
+              <span id="sizeMeta" class="meta-detail"></span>
+            </div>
+
+            <div class="view-tabs" role="tablist" aria-label="Preview mode">
+              <button
+                id="tabSheet"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                class="tab-btn is-active"
+                data-view="sheet"
+              >
+                Sheet Preview
+              </button>
+              <button
+                id="tabPdf"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                class="tab-btn"
+                data-view="pdf"
+              >
+                PDF Viewer
+              </button>
+            </div>
+          </div>
+
+          <div class="preview-stage">
+            <div id="sheetPreviewPane" class="sheet-pane">
+              <div id="svgContainer" class="svg-paper"></div>
+            </div>
+
+            <div id="pdfPreviewPane" class="pdf-pane" hidden>
+              <iframe
+                id="pdfFrame"
+                class="pdf-frame"
+                title="Generated Calendar PDF"
+              ></iframe>
+              <p class="pdf-fallback-note">
+                If your browser does not display inline PDFs, switch to <strong>Sheet Preview</strong> or click <strong>Download PDF</strong>.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="/theme/open-calendar/pdf-writer.js"></script>
+  <script src="/theme/open-calendar/calendar.js"></script>
+  <script src="/theme/open-calendar/app.js"></script>
+</body>
+
+</html>
